@@ -30,3 +30,7 @@ The purpose of this project was to practice basic HTML concepts and develop a be
 Project Type
 
 Mini Project – HTML Fundamentals.
+
+Project Preview 
+![image alt](https://github.com/tibyanma/HTML-Basics/blob/21ac6e986bf569086fbb47e7e990dd7e8abe4e44/HTML%20preview.png)
+![image alt](https://github.com/tibyanma/HTML-Basics/blob/21ac6e986bf569086fbb47e7e990dd7e8abe4e44/HTML%20preview%201.png)
